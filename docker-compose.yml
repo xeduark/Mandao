@@ -1,0 +1,6 @@
+# Un solo punto de entrada: `docker compose up -d` desde la raíz.
+# Los servicios (Laravel + PostgreSQL) los define Sail en mandao-api/compose.yaml.
+name: mandao
+include:
+  - path: mandao-api/compose.yaml
+    env_file: mandao-api/.env

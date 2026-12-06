@@ -1,0 +1,4 @@
+# Secretos locales: nunca al repo. Solo se versiona .env.example
+.env
+.env.*
+!.env.example
